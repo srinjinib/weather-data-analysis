@@ -12,13 +12,3 @@ The goal is to provide insights into seasonal variations and correlations betwee
 - Perform correlation analysis to identify relationships between variables.
 - Visualize trends and patterns using Matplotlib and Seaborn.
 
-## How to Run
-1. Clone the repository:
-
-git clone https://github.com/your-username/weather_data_analysis.git
-cd weather_data_analysis
-python -m venv env
-source env/bin/activate  # On Windows: env\Scripts\activate
-pip install -r requirements.txt
-jupyter notebook SRINJINI_BANDYOPADHYAY_weatherdata.ipynb
-
